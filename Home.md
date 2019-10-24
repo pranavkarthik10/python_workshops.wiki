@@ -1,4 +1,4 @@
-# PYTHON WORKSHOP WIKI
+# Python Workshop Wiki
 ![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)![[Unable to display image]](http://icons.iconarchive.com/icons/cornmanthe3rd/plex/72/Other-python-icon.png)
 
 **Welcome to the python workshops wiki! :**
